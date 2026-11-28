@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Management System</h1>
+
+    <!-- ITEM FORM -->
+    <div class="container">
+        <h2>Add Item</h2>
+
+        <input id="name" placeholder="Item Name">
+        <input id="description" placeholder="Description">
+        <input id="price" type="number" placeholder="Price">
+
+        <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <!-- CATEGORY FORM -->
+    <div class="container">
+        <h2>Add Category</h2>
+
+        <input id="categoryName" placeholder="Category Name">
+        <input id="details" placeholder="Details">
+
+        <button onclick="addCategory()">Add Category</button>
+    </div>
+
+    <!-- ITEM LIST -->
+    <div class="container">
+        <h2>Item Records</h2>
+        <div id="itemList"></div>
+    </div>
+
+    <!-- CATEGORY LIST -->
+    <div class="container">
+        <h2>Category Records</h2>
+        <div id="categoryList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
